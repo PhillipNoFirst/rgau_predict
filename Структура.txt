@@ -1,0 +1,12 @@
+rga_predictor/
+├── app.py                  # Flask-приложение
+├── model.py                # логика модели (перенос из ноутбука)
+├── requirements.txt
+├── data/
+│   ├── games_clean1.csv
+│   └── chempionaty_vyshaya_liga_komandy_dodelany_2.xlsx
+├── templates/
+│   └── index.html
+└── static/
+    ├── style.css
+    └── app.js

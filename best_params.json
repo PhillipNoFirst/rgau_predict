@@ -1,0 +1,9 @@
+{
+    "sigma": 0.5,
+    "max_draw": 0.7,
+    "scale": 2.0,
+    "home_bonus": 0.35,
+    "w_ppg": 0.5,
+    "w_gd": 0.2,
+    "w_form": 0.3
+}
